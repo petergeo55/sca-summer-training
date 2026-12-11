@@ -1,0 +1,21 @@
+﻿source_file,predicted_category,classifier_confidence,reference_number,date,subject,needs_human_review
+data/synthetic_documents/memo/memo_000.png,memo,0.975,MEMO-1000,2026-05-28,System downtime notice,False
+data/synthetic_documents/memo/memo_001.png,memo,0.938,MEMO-1001,2026-05-22,Meeting summary,False
+data/synthetic_documents/memo/memo_002.png,memo,0.992,MEMO-1002,2026-08-10,System downtime notice,False
+data/synthetic_documents/memo/memo_003.png,memo,0.974,MEMO-1003,2026-06-21,Staff schedule update,False
+data/synthetic_documents/memo/memo_004.png,memo,0.939,MEMO-1004,2026-02-24,Policy reminder,False
+data/synthetic_documents/procurement_form/procurement_form_000.png,procurement_form,0.999,PROC-1000,2026-02-12,,False
+data/synthetic_documents/procurement_form/procurement_form_001.png,procurement_form,0.998,PROC-1001,2026-06-27,,False
+data/synthetic_documents/procurement_form/procurement_form_002.png,procurement_form,0.999,PROC-1002,2026-05-12,,False
+data/synthetic_documents/procurement_form/procurement_form_003.png,procurement_form,0.999,PROC-1003,2026-07-15,,False
+data/synthetic_documents/procurement_form/procurement_form_004.png,procurement_form,0.998,PROC-1004,2026-06-25,,False
+data/synthetic_documents/technical_report/technical_report_000.png,technical_report,0.999,TR-1000,2026-05-23,System performance review,False
+data/synthetic_documents/technical_report/technical_report_001.png,technical_report,0.999,TR-1001,2026-07-23,System performance review,False
+data/synthetic_documents/technical_report/technical_report_002.png,technical_report,0.999,TR-1002,2026-07-26,System performance review,False
+data/synthetic_documents/technical_report/technical_report_003.png,technical_report,0.997,TR-1003,2026-03-25,Upgrade assessment,False
+data/synthetic_documents/technical_report/technical_report_004.png,technical_report,0.997,TR-1004,2026-06-20,Test results summary,False
+data/synthetic_documents/correspondence/correspondence_000.png,correspondence,0.884,CORR-1000,2026-08-28,Delivery confirmation,False
+data/synthetic_documents/correspondence/correspondence_001.png,correspondence,0.694,CORR-1001,2026-09-17,Delivery confirmation,True
+data/synthetic_documents/correspondence/correspondence_002.png,correspondence,0.844,CORR-1002,2026-08-13,Clarification request,False
+data/synthetic_documents/correspondence/correspondence_003.png,correspondence,0.892,CORR-1003,2026-02-28,Clarification request,False
+data/synthetic_documents/correspondence/correspondence_004.png,correspondence,0.827,CORR-1004,2026-05-20,Delivery confirmation,False

@@ -1,0 +1,13 @@
+__pycache__/
+*.pt
+iddcs/data/
+.dart_tool/
+build/
+.flutter-plugins*
+.idea/
+android/
+ios/
+web/
+windows/
+linux/
+macos/
